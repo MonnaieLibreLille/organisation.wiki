@@ -38,7 +38,7 @@ Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine a
 Étapes :
 
 1. on copie l'existant (fork)
-- on agit sur sa copie de l'existant
+- on agit sur sa propre copie de l'existant
 - on soumet ses modifications aux intéressés (contribution)
 - on regroupe les actions ou on mène des actions séparées
 - on fait en sorte que l'action laisse des traces pour qu'elle soit réutilisable par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
