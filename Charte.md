@@ -11,7 +11,7 @@ Dans un tel contexte, le cadre doit faciliter le travail en commun de participan
 
 Le cadre de travail est basé sur 
 - des [méthodes agiles](https://github.com/MonnaieLibreLille/organisation/wiki/charte#m%C3%A9thodes-agiles)
-- la philosophie KISS (restez simple et stupide),
+- le [principe KISS](https://fr.wikipedia.org/wiki/Principe_KISS) (restez simple et stupide),
 - la [stigmergie](http://www.lilianricaud.com/travail-en-reseau/la-stigmergie-un-nouvelle-modele-de-gouvernance-collaborative/) : droit à l'erreur, centré sur l'action et les traces pour faciliter la réutilisation du travail.
 
 ## Méthodes agiles
@@ -22,7 +22,7 @@ Le cadre de travail est basé sur
 - [[décisions par vote binaire|decision]] : tout doit pouvoir être proposé et remis en question rapidement et simplement
 - accepter l'imprévu comme une nouvelle activité à faire et non comme un problème indésirable
 
-## Principe [KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
+## [Principe KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
 
 Rester simple, stupide (*"Keep It Simple, Stupid"*, créé en 1960 par la marine américaine).
 
@@ -33,7 +33,7 @@ Rester simple, stupide (*"Keep It Simple, Stupid"*, créé en 1960 par la marine
 
 ![stigmergie](https://codoit.github.io/images/stigmergy.png)
 
-Étapes :
+### Étapes :
 
 1. On se met d'accord sur l'**objectif global et principal** (ici, l'expérimentation de la monnaie libre) en _laissant les détails de côté_
 - on **cherche un projet** qui nous intéresse et **on le copie** (fork)
@@ -42,13 +42,23 @@ Rester simple, stupide (*"Keep It Simple, Stupid"*, créé en 1960 par la marine
 - on **regroupe** les **actions** ou on ***mène** des **actions séparées***
 - on fait en sorte que l'action laisse des **traces** pour qu'elle soit **réutilisable** par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
 
-**Modèle centré sur l'action et les traces** et non sur la décision comme le font les modèles hiérarchiques et coopératifs (qui concentre le pouvoir de décision aux personnes les plus influantes).
+### Organisation : action et trace pour la créativité
+
+**Modèle centré sur l'action et les traces** et non sur la décision comme le font les modèles hiérarchiques et coopératifs (qui concentrent le pouvoir de décision sur les personnes les plus influantes).
 
 Il met en avant la **créativité**. L'open-source en informatique se base sur ce principe et a permi à l'informatique d'avancer rapidement et d'être aujourd'hui partout.
 
-> Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimité*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), il faut se sentir légitime d'agir, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+> Toutefois, la stigmergie n'est pas incompatible avec les organisations hiérarchiques et coopératives. Tout groupe au sein de la stigmergie peut fonctionner en hiérarchie ou coopération, à condition de laisser des traces aux autres groupes de travail
+
+### légitimité à agir
+
+Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimité*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), il faut se sentir légitime d'agir, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+
+### droit à l'erreur
 
 Il est important de **ne pas avoir peur de faire des erreurs**. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
+
+### concurrence
 
 Si **des actions rentrent en concurrence**, il est important de **rappeler l'objectif principal et global** pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
