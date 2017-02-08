@@ -10,7 +10,7 @@ Sachez que dans 99% des cas, ce contenu va finir dans les oubliettes, alors n'h�
 
 Une bonne rubrique et un bon titre suffiront à retrouver ultérieurement votre vidéo, et le partage permettra à d'autres qui ne connaissent pas l'existence de la vidéo, de la comprendre en partie à l'aide de ces contenus partagés depuis un seul et même endroit !
 
-# Contenu marketing
+# Contenu à destination du grand public
 
 Le [site web](https://monnaielibrelille.github.io/communication/) est tout indiqué pour rapidement faire connaitre le contenu du projet.
 
