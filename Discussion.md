@@ -25,3 +25,7 @@ Dans le cas d'une annonce large et à question fermée, il convient d'utiliser l
 Les inscriptions se font ici : https://framalistes.org/sympa/subscribe/monnaielibre-lille
 
 Les mails doivent contenir un sujet clair et des mots clefs importants pour faciliter leur recherche ultérieure
+
+# Réunion
+
+Une réunion permet de synchroniser l'énergie et les objectifs de chacun vis à vis du projet global
