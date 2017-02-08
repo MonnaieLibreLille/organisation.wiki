@@ -19,6 +19,16 @@ L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener
 
 **Chercher une action à faire en 30 secondes et la rendre compréhensible en 1 minute !**
 
+## Trello
+
+### Chercher/créer une action
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
+
+### Éditer une action
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
+
 ## Github
 
 ### Chercher/créer une action
@@ -30,13 +40,3 @@ Choisir un projet puis cliquer sur "issue" :
 ### Éditer une action
 
 ![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issue.png)
-
-## Trello
-
-### Chercher/créer une action
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
-
-### Éditer une action
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
