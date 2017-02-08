@@ -2,8 +2,8 @@ Ce projet vise à organiser interne de l'expérimentation de la monnaie libre à
 
 Pages disponibles :
 - [[Charte]]
-- [[Outils]]
 - [[Action]]
 - [[Discussion]]
 - [[Contenu]]
+- [[Outils]]
 - [[Development]]
