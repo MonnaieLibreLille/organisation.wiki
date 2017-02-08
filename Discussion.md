@@ -32,4 +32,6 @@ Une réunion permet de synchroniser l'énergie et les objectifs de chacun vis à
 
 Il est donc impératif que les personnes présentes soient au clair avec l'organisation, les outils et finalement avec les sujets de la réunion !
 
-Les modèles stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils car ils pourront toujours être travaillés à distance. Alors que sans une bonne maitrise des outils et de l'organisation, rien n'avancera entre les réunions.
+Le modèle stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
+
+Il est important d'avoir des individus un maximum autonomes dans un collectif peu structuré, sinon, le projet va tendre vers un noyau dur d'individus qui vont accaparer la connaissance de par leur implication disproportionnée par rapport à d'autres personnes qui se retrouveront rapidement découragées. Et au final, ce noyau va doucement s'épuiser ou rejoindre un modèle décisionnel et structuré en hiérarchie ou en coopération, pour reproduire les mêmes schémas de société actuel, qui sont déjà progressivement dépassés par l'open-source.
