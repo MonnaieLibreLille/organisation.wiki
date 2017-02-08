@@ -1,6 +1,5 @@
 # Outils utilisés respectant la [[charte]] de l'organisation
 
-- [[Décision de groupe|Discussion]] : https://www.loomio.org/g/dxTGmZ3M/monnaielibrelille
 - [[Gestion des actions|Action]] :
   + kanban trello : https://trello.com/monnaielibrelille
   + issues github [organisation](https://github.com/MonnaieLibreLille/organisation/issues), [communication](https://github.com/MonnaieLibreLille/communication/issues), [expérimentation](https://github.com/MonnaieLibreLille/experimentation/issues), [formation](https://github.com/MonnaieLibreLille/formation/issues)
