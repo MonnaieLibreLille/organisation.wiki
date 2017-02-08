@@ -37,7 +37,7 @@ Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine a
 
 Étapes :
 
-1. On se met d'accord sur l'*objectif global et principal* (ici, l'expérimentation de la monnaie libre) en _laissant les détails de côté_
+1. On se met d'accord sur l'**objectif global et principal** (ici, l'expérimentation de la monnaie libre) en _laissant les détails de côté_
 - on *cherche un projet* qui nous intéresse et *on le copie* (fork)
 - on *agit sur sa propre copie* du projet
 - on *propose* les *modifications* aux intéressés (contribution)
