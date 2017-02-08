@@ -4,7 +4,7 @@ Il existe plusieurs manières de discuter, et pour rester efficace, il convient 
 
 # Discussion courte et spontanée sur une nouvelle activité
 
-L'outil à privilégier est le [chat](https://framalistes.org/sympa/subscribe/monnaielibre-lille). Si la discussion devient trop longue, il faut se référer à la section suivante...
+L'outil à privilégier est le [chat](https://chat.lescommuns.org/channel/monnaie_libre_lille). Si la discussion devient trop longue, il faut se référer à la section suivante...
 
 # Discussion longue
 
