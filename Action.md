@@ -7,20 +7,6 @@ Une action doit être
 - **planifiée** : état d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
 - **personnalisée** : montrer les participants
 
-# tutoriels
-
-Rendre compréhensible toute action en une minute
-
-## issue github : projet/issues ([organisation](https://github.com/monnaielibrelille/organisation/issues), [formation](https://github.com/monnaielibrelille/formation/issues), [communication](https://github.com/monnaielibrelille/communication/issues), etc.)
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issue.png)
-
-## action trello
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
-
 La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
 
 Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
@@ -28,3 +14,29 @@ Il est important de ne pas avoir peur de faire des erreurs. L'historisation est 
 Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
+
+# Tutoriels
+
+**Chercher une action à faire en 30 secondes et la rendre compréhensible en 1 minute !**
+
+## Github
+
+### Chercher/créer une action
+
+Choisir un projet puis cliquer sur "issue" :
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issues.png)
+
+### Éditer une action
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issue.png)
+
+## Trello
+
+### Chercher/créer une action
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
+
+### Éditer une action
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
