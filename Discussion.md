@@ -4,7 +4,7 @@ Il existe plusieurs manières de discuter, et pour rester efficace, il convient 
 
 # Discussion courte et spontanée sur une nouvelle activité
 
-L'outil à privilégier est le [chat](https://framalistes.org/sympa/subscribe/monnaielibre-lille). Si la discussion devient trop longue, il faut impérativement créer une activité dans un kanban
+L'outil à privilégier est le [chat](https://framalistes.org/sympa/subscribe/monnaielibre-lille). Si la discussion devient trop longue, il faut se référer à la section suivante...
 
 # Discussion longue
 
@@ -12,9 +12,11 @@ Dans le but d'être rapidement rejointe ou comprise par d'autres personnes, il c
 
 # Proposition
 
-Les propositions en attente de décision ne sont pas légitimes sauf si elles recquièrent un large consensus propre aux organisations coopératives
+Les propositions sont la base d'une action de groupe, mais elles doivent rester orientées action et non décision. Même s'il est rassurant de se mettre d'accord sur des points théoriques, rien ne vaut la pratique !
 
-Le [loomio](https://www.loomio.org/g/dxTGmZ3M/monnaielibrelille) est une pièce maitresse pour satisfaire ces décisions
+Toutefois, si une décision semble nécessaire, il convient qu'elle reste rapide et pas source de réunions qui peuvent décourager l'action et favoriser l'entre-soi, en réduisant par la même occasion la diversité des opinions et tendent vers un modèle coopératif où une minorité de personnes influantes vont décider pour tous en utilisant la pression de groupe !
+
+Le [loomio](https://www.loomio.org/g/dxTGmZ3M/monnaielibrelille) est une pièce maitresse pour satisfaire ces décisions rapides et constructives. Chacun peut proposer ou participer à des micro-débats à échéance, en votant par oui ou non. Une fois l'échéance passée, les oui et les non pourront se réunir pour faire chacun de leur côté les [[actions|Action]] issuent des micro-débats.
 
 # Annonce
 
