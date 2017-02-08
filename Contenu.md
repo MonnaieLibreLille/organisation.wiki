@@ -12,7 +12,7 @@ Une bonne rubrique et un bon titre suffiront à retrouver ultérieurement votre 
 
 # Contenu marketing
 
-Le [site web](https://github.com/MonnaieLibreLille/communication/blob/master/README.md) est tout indiqué pour rapidement faire connaitre le contenu du projet
+Le [site web](https://monnaielibrelille.github.io/communication/) est tout indiqué pour rapidement faire connaitre le contenu du projet
 
 # Contenu rîche
 
