@@ -1,9 +1,9 @@
 # Valeurs
 
+- **créativité et partage** : légalement protégé pour le partage de connaissance et à la créativité
 - **apolitique** : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
-- **transparente** : pour faciliter les contributions extérieures
-- **libre de droits** : légalement protégé contre d'autres valeurs que celles de la charte mais doit profiter à la créativité et au partage de connaissance
-- **historisé** : pour revenir à une version stable dans le cas d'actions malveillantes de l'extérieur
+- **transparence et accessibilité** : faciliter tout type de contribution
+- **droit à l'erreur** : ne pas bloquer l'initiative par de la décision collective et savoir revenir en arrière si besoin
 
 # Cadre de travail
 
@@ -12,7 +12,7 @@ Dans un tel contexte, le cadre doit faciliter le travail en commun de participan
 Le cadre de travail est basé sur 
 - des [méthodes agiles](https://github.com/MonnaieLibreLille/organisation/wiki/charte#m%C3%A9thodes-agiles)
 - la philosophie KISS (restez simple et stupide),
-- la [stigmergie](http://www.lilianricaud.com/travail-en-reseau/la-stigmergie-un-nouvelle-modele-de-gouvernance-collaborative/) : droit à l'erreur, centré sur l'action et les traces pour faciliter la réutilisation du travail .
+- la [stigmergie](http://www.lilianricaud.com/travail-en-reseau/la-stigmergie-un-nouvelle-modele-de-gouvernance-collaborative/) : droit à l'erreur, centré sur l'action et les traces pour faciliter la réutilisation du travail.
 
 ## Méthodes agiles
 
