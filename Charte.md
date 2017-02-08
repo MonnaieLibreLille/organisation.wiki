@@ -39,7 +39,9 @@ Modèle centré sur l'action et les traces et non sur la décision comme le font
 
 Il met en avant la créativité. L'open-source en informatique se base sur ce principe et a permi à l'informatique d'avancer rapidement et d'être aujourd'hui partout.
 
-> Dans ce modèle non-décisionnel, plus une action est réutilisée et plus elle est légitimité. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), il faut se sentir légitime d'agir, puis montrer l'action pour voir si elle intéresse, et paufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+> Dans ce modèle non-décisionnel, plus une action est réutilisée et plus elle est légitimité. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), il faut se sentir légitime d'agir, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+
+Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
 Étapes :
 
@@ -48,3 +50,7 @@ Il met en avant la créativité. L'open-source en informatique se base sur ce pr
 - on soumet ses modifications aux intéressés (contribution)
 - on regroupe les actions ou on mène des actions séparées
 - on fait en sorte que l'action laisse des traces pour qu'elle soit réutilisable par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
+
+Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
+
+L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
