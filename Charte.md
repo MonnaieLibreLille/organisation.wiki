@@ -1,7 +1,5 @@
 # Charte de l'organisation
 
-Ce projet vise à expérimenter la monnaie libre à Lille dans un contexte réel d'utilisation, par le biais d'utilisateurs qui pratiquent entre eux des échanges monétisés de services ou de biens.
-
 ## Valeurs
 
 - apolitique : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
