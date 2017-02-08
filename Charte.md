@@ -50,15 +50,15 @@ Il met en avant la **créativité**. L'open-source en informatique se base sur c
 
 > Toutefois, la stigmergie n'est pas incompatible avec les organisations hiérarchiques et coopératives. Tout groupe au sein de la stigmergie peut fonctionner en hiérarchie ou coopération, à condition de laisser des traces aux autres groupes de travail
 
-### légitimité à agir
+### Légitimité de l'action par l'usage
 
 Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimite*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), plutôt que demander l'autorisation d'agir, il faut se sentir légitime d'agir, en s'inspirant/réutilisant de ce qui existe, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
 
-### droit à l'erreur
+### Droit à l'erreur
 
 Il est important de **ne pas avoir peur de faire des erreurs**. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
-### concurrence
+### Concurrence
 
 Si **des actions rentrent en concurrence**, il est important de **rappeler l'objectif principal et global** pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
