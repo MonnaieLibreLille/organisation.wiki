@@ -2,10 +2,10 @@
 
 ## Valeurs
 
-- apolitique : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
-- transparente : pour faciliter les contributions extérieures
-- libre de droits : légalement protégé contre d'autres valeurs que celles de la charte mais doit profiter à la créativité et au partage de connaissance
-- historisé : pour revenir à une version stable dans le cas d'actions malveillantes de l'extérieur
+- **apolitique** : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
+- **transparente** : pour faciliter les contributions extérieures
+- **libre de droits** : légalement protégé contre d'autres valeurs que celles de la charte mais doit profiter à la créativité et au partage de connaissance
+- **historisé** : pour revenir à une version stable dans le cas d'actions malveillantes de l'extérieur
 
 ## Cadre de travail
 
@@ -28,8 +28,8 @@ Le cadre de travail est basé sur
 
 Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine américaine).
 
-- penser à faire gagner du temps aux autres : rester simple et synthétique car les participants n'ont ni la même culture, ni les mêmes motivations et ni la même énergie à dépenser dans le projet
-- rester accessible à toute personne motivée pour contribuer dans le projet
+- penser à **faire gagner du temps aux autres** : rester **simple** et **synthétique** car les participants n'ont ni la même culture, ni les mêmes motivations et ni la même énergie à dépenser dans le projet
+- rester **accessible** à toute personne motivée pour contribuer dans le projet
 
 ### [Stigmergie](https://codoit.github.io/#stigmergic-model)
 
