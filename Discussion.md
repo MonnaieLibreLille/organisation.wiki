@@ -28,10 +28,15 @@ Les mails doivent contenir un sujet clair et des mots clefs importants pour faci
 
 # Réunion
 
-Une réunion permet de synchroniser l'énergie et les objectifs de chacun vis à vis du projet global afin de favoriser le travail de chacun au cours de la réunion de travail ou des actions à distance
+Une réunion permet de fédérer l'énergie et les objectifs de chacun vis à vis du projet global afin de favoriser le travail de chacun au cours de la réunion de travail ou des actions à distance
 
-Il est donc impératif que les personnes présentes soient au clair avec l'organisation, les outils et finalement avec les sujets de la réunion !
+Il est donc impératif que les personnes présentes soient au clair avec
+
+1. l'organisation : le projet n'avancera pas sans cadre et sans objectif global commun
+- les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
+- les actions : il est important de profiter de la réunion pour mettre à jour les avancements des actions (mettre à la poubelle les actions qui n'avancent plus, pousser à terminer les actions presque terminées, etc.)
+- les sujets de la réunion : 
 
 Le modèle stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
 
-Il est important d'avoir des individus un maximum autonomes dans un collectif peu structuré, sinon, le projet va tendre vers un noyau dur d'individus qui vont accaparer la connaissance de par leur implication disproportionnée par rapport à d'autres personnes qui se retrouveront rapidement découragées. Et au final, ce noyau va doucement s'épuiser ou rejoindre un modèle décisionnel et structuré en hiérarchie ou en coopération, pour reproduire les mêmes schémas de société actuel, qui sont déjà progressivement dépassés par l'open-source.
+> Il est important d'avoir des individus un maximum autonomes dans un collectif peu structuré, sinon, le projet va tendre vers un noyau dur d'individus qui vont accaparer la connaissance de par leur implication disproportionnée par rapport à d'autres personnes qui se retrouveront rapidement découragées. Et au final, ce noyau va doucement s'épuiser ou rejoindre un modèle décisionnel et structuré en hiérarchie ou en coopération, pour reproduire les mêmes schémas de société actuel, qui sont déjà progressivement dépassés par l'open-source.
