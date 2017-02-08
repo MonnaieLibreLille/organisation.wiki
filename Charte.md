@@ -44,7 +44,7 @@ Rester simple, stupide (*"Keep It Simple, Stupid"*, créé en 1960 par la marine
 
 ### Organisation : action et trace pour la créativité
 
-**Modèle centré sur l'action et les traces** et non sur la décision comme le font les modèles hiérarchiques et coopératifs (qui concentrent le pouvoir de décision sur les personnes les plus influantes).
+**Modèle centré sur l'action et les traces** et non sur la décision comme le font les modèles hiérarchiques et coopératifs (qui concentrent le pouvoir de décision sur les personnes les plus influentes).
 
 Il met en avant la **créativité**. L'open-source en informatique se base sur ce principe et a permi à l'informatique d'avancer rapidement et d'être aujourd'hui partout.
 
