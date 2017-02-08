@@ -7,3 +7,9 @@ Une action doit être réutilisable et historisée pour faciliter les contributi
 - planifiée : comprendre un état d'avancement et une date d'échéance pour savoir jusqu'à quand la tâche est valide et savoir quelles sont les tâches à faire
 
 La légitimité d'une action dépend de sa réutilisation et non des décisions de personnes non impliquées dans l'action. Alors faites, puis montrez et enfin pauffinez !
+
+Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
+
+Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
+
+L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
