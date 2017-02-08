@@ -1,13 +1,11 @@
-# Charte de l'organisation
-
-## Valeurs
+# Valeurs
 
 - **apolitique** : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
 - **transparente** : pour faciliter les contributions extérieures
 - **libre de droits** : légalement protégé contre d'autres valeurs que celles de la charte mais doit profiter à la créativité et au partage de connaissance
 - **historisé** : pour revenir à une version stable dans le cas d'actions malveillantes de l'extérieur
 
-## Cadre de travail
+# Cadre de travail
 
 Dans un tel contexte, le cadre doit faciliter le travail en commun de participants plus ou moins impliqués, rîches de différents points de vue et compétences.
 
@@ -16,7 +14,7 @@ Le cadre de travail est basé sur
 - la philosophie KISS (restez simple et stupide),
 - la [stigmergie](http://www.lilianricaud.com/travail-en-reseau/la-stigmergie-un-nouvelle-modele-de-gouvernance-collaborative/) : droit à l'erreur, centré sur l'action et les traces pour faciliter la réutilisation du travail .
 
-### Méthodes agiles
+## Méthodes agiles
 
 - Ne pas chercher à tout anticiper pour pouvoir s'adapter à l'imprévu
 - préserver son énergie sur le long terme : découpage de grandes tâches en petites pour conserver une motivation constante
@@ -24,14 +22,14 @@ Le cadre de travail est basé sur
 - [[décisions par vote binaire|decision]] : tout doit pouvoir être proposé et remis en question rapidement et simplement
 - accepter l'imprévu comme une nouvelle activité à faire et non comme un problème indésirable
 
-### Philosophie [KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
+## Philosophie [KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
 
 Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine américaine).
 
 - penser à **faire gagner du temps aux autres** : rester **simple** et **synthétique** car les participants n'ont ni la même culture, ni les mêmes motivations et ni la même énergie à dépenser dans le projet
 - rester **accessible** à toute personne motivée pour contribuer dans le projet
 
-### [Stigmergie](https://codoit.github.io/#stigmergic-model)
+## [Stigmergie](https://codoit.github.io/#stigmergic-model)
 
 ![stigmergie](https://codoit.github.io/images/stigmergy.png)
 
