@@ -37,8 +37,9 @@ Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine a
 
 Étapes :
 
-1. on copie l'existant (fork)
-- on agit sur sa propre copie de l'existant
+1. On se met d'accord sur l'objectif global et principal (ici, l'expérimentation de la monnaie libre) en laissant les détails de côté
+- on cherche un projet qui nous intéresse et on le copie (fork)
+- on agit sur sa propre copie du projet
 - on soumet ses modifications aux intéressés (contribution)
 - on regroupe les actions ou on mène des actions séparées
 - on fait en sorte que l'action laisse des traces pour qu'elle soit réutilisable par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
@@ -51,6 +52,6 @@ Il met en avant la créativité. L'open-source en informatique se base sur ce pr
 
 Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
-Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
+Si deux actions rentrent en collision, il est important de rappeler *l'objectif principal et global* pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
