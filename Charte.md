@@ -19,7 +19,7 @@ Le cadre de travail est basé sur
 - Ne pas chercher à tout anticiper pour pouvoir s'adapter à l'imprévu
 - préserver son énergie sur le long terme : découpage de grandes tâches en petites pour conserver une motivation constante
 - [[kanban|Action]] pour le suivi des tâches : état d'avancement des tâches et savoir qui fait quoi
-- [[décisions par vote binaire|decision]] : tout doit pouvoir être proposé et remis en question rapidement et simplement
+- [[décisions par vote binaire|discussion]] : tout doit pouvoir être proposé et remis en question rapidement et simplement
 - accepter l'imprévu comme une nouvelle activité à faire et non comme un problème indésirable
 
 ## [Principe KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
