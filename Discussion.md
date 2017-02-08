@@ -28,4 +28,8 @@ Les mails doivent contenir un sujet clair et des mots clefs importants pour faci
 
 # Réunion
 
-Une réunion permet de synchroniser l'énergie et les objectifs de chacun vis à vis du projet global
+Une réunion permet de synchroniser l'énergie et les objectifs de chacun vis à vis du projet global afin de favoriser le travail de chacun au cours de la réunion de travail ou des actions à distance
+
+Il est donc impératif que les personnes présentes soient au clair avec l'organisation, les outils et finalement avec les sujets de la réunion !
+
+Les modèles stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils car ils pourront toujours être travaillés à distance. Alors que sans une bonne maitrise des outils et de l'organisation, rien n'avancera entre les réunions.
