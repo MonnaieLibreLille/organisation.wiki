@@ -22,9 +22,9 @@ Le cadre de travail est basé sur
 - [[décisions par vote binaire|decision]] : tout doit pouvoir être proposé et remis en question rapidement et simplement
 - accepter l'imprévu comme une nouvelle activité à faire et non comme un problème indésirable
 
-## Philosophie [KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
+## Principe [KISS](https://fr.wikipedia.org/wiki/Principe_KISS)
 
-Rester simple et stupide (Keep It Simple, Stupid, créé en 1960 par la marine américaine).
+Rester simple, stupide (Keep It Simple, Stupid, créé en 1960 par la marine américaine).
 
 - penser à **faire gagner du temps aux autres** : rester **simple** et **synthétique** car les participants n'ont ni la même culture, ni les mêmes motivations et ni la même énergie à dépenser dans le projet
 - rester **accessible** à toute personne motivée pour contribuer dans le projet
