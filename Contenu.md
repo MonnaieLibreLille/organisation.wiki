@@ -12,7 +12,9 @@ Une bonne rubrique et un bon titre suffiront à retrouver ultérieurement votre 
 
 # Contenu marketing
 
-Le [site web](https://monnaielibrelille.github.io/communication/) est tout indiqué pour rapidement faire connaitre le contenu du projet
+Le [site web](https://monnaielibrelille.github.io/communication/) est tout indiqué pour rapidement faire connaitre le contenu du projet.
+
+Github intègre un générateur de site web où le contenu est basé sur du markdown (langage utilisé pour écrire ce wiki), et plusieurs rendus visuels sont proposés par défaut.
 
 # Contenu rîche
 
