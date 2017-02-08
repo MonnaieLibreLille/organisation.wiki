@@ -10,7 +10,9 @@
   + mailing liste : monnaielibre-lille@framalistes.org : (inscription : https://framalistes.org/sympa/subscribe/monnaielibre-lille)
 - [[Contenu]] :
   + wiki des repositories github pour de l'interne
+  + wiki [media](https://github.com/monnaielibrelille/media) pour le contenu volatile (vidéos, images, urls)
   + [wikibook de la monnaie locale de lille](https://fr.wikibooks.org/wiki/Monnaie_locale_compl%C3%A9mentaire/) pour de l'externe
+  + [site web](https://monnaielibrelille.github.io/communication/) pour du contenu à diffuser au grand public
 - Planification d'actions de groupe : https://framadate.org/
 - Forum duniter : https://forum.duniter.org/
 - [[Développement logiciel|Development]] : projets github dans le groupe https://github.com/monnaielibrelille/
