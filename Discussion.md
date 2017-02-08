@@ -30,12 +30,14 @@ Les mails doivent contenir un sujet clair et des mots clefs importants pour faci
 
 Une réunion permet de fédérer l'énergie et les objectifs de chacun vis à vis du projet global afin de favoriser le travail de chacun au cours de la réunion de travail ou des actions à distance
 
-Une réunion doit succéssivement présenter les sujets suivant dans l'ordre proposé
+Une réunion doit successivement présenter les sujets suivant dans l'ordre proposé
 
 1. l'organisation : le projet n'avancera pas sans cadre et sans objectif global commun
 - les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
 - les actions : il est important de profiter de la réunion pour mettre à jour les avancements des actions (mettre à la poubelle les actions qui n'avancent plus, pousser à terminer les actions presque terminées, etc.)
-- les sujets de la réunion : 
+- les sujets de la réunion
+
+Et utiliser un scribe pour retranscrire la réunion (traces, traces, traces) !
 
 Le modèle stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
 
