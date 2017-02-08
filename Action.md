@@ -1,10 +1,25 @@
-Une action doit être réutilisable et historisée pour faciliter les contributions et son évolution
+Une action doit être 
 
-# Propriétés
+- **catégorisée** : par projet [github](https://github.com/monnaielibrelille)/[trello](https://trello.com/monnaielibrelille) ou thématique/labèle (argent, bio, amélioration, commerce, etc.)
+- **compréhensible en 1 minute** : un nom comprennant au plus 5 mots, une description à lire en 30 secondes maximum et un résumé utilisant le hashtag "#résumé" dans le cas de commentaires/discussions trop longues pour permettre à n'importe qui de décider de la rejoindre en maximum une minute
+- **réutilisable** : facile à copier, open-source et libre d'accès
+- **historisée** : faciliter les contributions et son évolution
+- **planifiée** : état d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
+- **personnalisée** : montrer les participants
 
-- **résumée** : permettre à n'importe qui de savoir en une minute de quoi il s'agît, quelque soit l'avancement de l'action. Pour cela, dans un fil de discussion trop long, il convient aux participants ou aux lecteurs de rajouter un résumé précédé du hashtag **#résumé**
-- **personnalisée** : savoir qui s'en occupe pour faciliter la contribution de personnes qui aiment travailler avec des groupes importants ou non
-- **planifiée** : comprendre un état d'avancement et une date d'échéance pour savoir jusqu'à quand la tâche est valide et savoir quelles sont les tâches à faire
+# tutoriels
+
+Rendre compréhensible toute action en une minute
+
+## issue github : projet/issues ([organisation](https://github.com/monnaielibrelille/organisation/issues), [formation](https://github.com/monnaielibrelille/formation/issues), [communication](https://github.com/monnaielibrelille/communication/issues), etc.)
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issue.png)
+
+## action trello
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
+
+![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
 
 La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
 
