@@ -1,4 +1,4 @@
-Outils utilisés respectant la [[charte]] de l'organisation
+# Outils utilisés respectant la [[charte]] de l'organisation
 
 - [décision de groupe](decision) : https://www.loomio.org/g/dxTGmZ3M
 - [distribution des tâches](process) : kanban par projet github [organisation](https://github.com/MonnaieLibreLille/organisation/projects), [communication](https://github.com/MonnaieLibreLille/communication/projects), [expérimentation](https://github.com/MonnaieLibreLille/experimentation/projects), [formation](https://github.com/MonnaieLibreLille/formation/projects)
@@ -7,3 +7,4 @@ Outils utilisés respectant la [[charte]] de l'organisation
 - planification de réunion : https://framadate.org/
 - forum duniter : https://forum.duniter.org/
 - [développement logiciel](code) : projets github dans le groupe https://github.com/monnaielibrelille/
+- mailing liste : monnaielibre-lille@framalistes.org : (inscription : https://framalistes.org/sympa/subscribe/monnaielibre-lille)
