@@ -15,7 +15,7 @@ Si deux actions rentrent en collision, il est important de rappeler l'objectif p
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
 
-# Tutoriels
+# Tutoriels (attention, ça pique les yeux...)
 
 **Chercher une action à faire en 30 secondes et la rendre compréhensible en 1 minute !**
 
