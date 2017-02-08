@@ -30,7 +30,7 @@ Les mails doivent contenir un sujet clair et des mots clefs importants pour faci
 
 Une réunion permet de fédérer l'énergie et les objectifs de chacun vis à vis du projet global afin de favoriser le travail de chacun au cours de la réunion de travail ou des actions à distance
 
-Il est donc impératif que les personnes présentes soient au clair avec
+Une réunion doit succéssivement présenter les sujets suivant dans l'ordre proposé
 
 1. l'organisation : le projet n'avancera pas sans cadre et sans objectif global commun
 - les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
