@@ -52,7 +52,7 @@ Il met en avant la **créativité**. L'open-source en informatique se base sur c
 
 ### légitimité à agir
 
-Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimité*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), il faut se sentir légitime d'agir, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimite*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), plutôt que demander l'autorisation d'agir, il faut se sentir légitime d'agir, en demandant éventuellement conseil, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
 
 ### droit à l'erreur
 
