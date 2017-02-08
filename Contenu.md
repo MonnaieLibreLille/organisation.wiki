@@ -6,7 +6,7 @@ Envie de poster une vidéo ou un site web intéressant dans un fil de discussion
 
 Alors n'oubliez pas que tout doit être réutilisable et facile à retrouver !
 
-Sachez que dans 99% des cas, ce contenu va finir dans les oubliettes, alors n'hésitez pas à le mettre dans le wiki [Contenu](https://github.com/MonnaieLibreLille/organisation/wiki/media/) avec des pages de thème, pleines de ce type de contenu, et là, vous aurez plus de facilité à retrouver un contenu  qui explique en 5mn, des heures d'échanges de discussion
+Sachez que dans 99% des cas, ce contenu va finir dans les oubliettes, alors n'hésitez pas à le mettre dans le wiki [Contenu](https://github.com/MonnaieLibreLille/media/wiki/) avec des pages de thème, pleines de ce type de contenu, et là, vous aurez plus de facilité à retrouver un contenu  qui explique en 5mn, des heures d'échanges de discussion
 
 Une bonne rubrique et un bon titre suffiront à retrouver ultérieurement votre vidéo, et le partage permettra à d'autres qui ne connaissent pas l'existence de la vidéo, de la comprendre en partie à l'aide de ces contenus partagés depuis un seul et même endroit !
 
