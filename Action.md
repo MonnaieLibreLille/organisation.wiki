@@ -6,7 +6,7 @@ Une action doit être réutilisable et historisée pour faciliter les contributi
 - **personnalisée** : savoir qui s'en occupe pour faciliter la contribution de personnes qui aiment travailler avec des groupes importants ou non
 - **planifiée** : comprendre un état d'avancement et une date d'échéance pour savoir jusqu'à quand la tâche est valide et savoir quelles sont les tâches à faire
 
-La légitimité d'une action dépend de sa réutilisation et non des décisions de personnes non impliquées dans l'action. Alors faites, puis montrez et enfin peaufinez !
+La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
 
 Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
