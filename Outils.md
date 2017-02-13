@@ -1,6 +1,6 @@
 # Outils utilisés respectant la [[charte]] de l'organisation
 
-La plupart des outils sont disponibles à cette adresse : https://lechangement.sandcats.io/grain/hzK5h72gpGeyMthf7uNZ7d/
+La plupart des outils sont disponibles à cette adresse : https://lechangement.sandcats.io/shared/BEdPHvq7cYrAsiJLKUd-YH3HkZ2Sn7xOyUwLN-gJ6vY
 
 ou ici : https://www.loomio.org/g/dxTGmZ3M/monnaielibrelille
 
