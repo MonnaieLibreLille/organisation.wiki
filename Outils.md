@@ -13,7 +13,7 @@ ou ici : https://www.loomio.org/g/dxTGmZ3M/monnaielibrelille
   + réunion : action de catégorie "réunion"
   + mailing liste : monnaielibre-lille@framalistes.org : (inscription : https://framalistes.org/sympa/subscribe/monnaielibre-lille)
 - [[Contenu]] :
-  + contenu volatile (vidéos, images, urls) : wiki à déterminer (github, gogs, wikimedia, dokuwiki ou [wikibook de la monnaie locale de lille](https://fr.wikibooks.org/wiki/Monnaie_locale_compl%C3%A9mentaire/)
+  + contenu volatile (vidéos, images, urls) : wiki à déterminer (github, gogs, wikimedia, dokuwiki ou [wikibook de la monnaie locale de lille](https://fr.wikibooks.org/wiki/Monnaie_locale_compl%C3%A9mentaire/))
   + grand public : site web [github](https://monnaielibrelille.github.io/communication/) ou [sandstorm](https://lechangement.sandcats.io/grain/xnM2gA5NFpoMGBSrCbLhmy)
   + Présentations : [hacker slides](https://lechangement.sandcats.io/grain/yk3r3aeHd7tjXLufiN7zcF)
   + schémas : [draw.io](https://lechangement.sandcats.io/apps/nfqhx83vvzm80edpgkpax8mhqp176qj2vwg67rgq5e3kjc5r4cyh)
