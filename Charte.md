@@ -1,7 +1,6 @@
 # Valeurs
 
 - **créativité et partage** : légalement protégé pour le partage de connaissance et à la créativité
-- **apolitique** : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
 - **transparence et accessibilité** : faciliter tout type de contribution
 - **droit à l'erreur** : ne pas bloquer l'initiative par de la décision collective et savoir revenir en arrière si besoin
 
