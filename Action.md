@@ -14,29 +14,3 @@ Il est important de ne pas avoir peur de faire des erreurs. L'historisation est 
 Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
-
-# Tutoriels (attention, ça pique les yeux...)
-
-**Chercher une action à faire en 30 secondes et la rendre compréhensible en 1 minute !**
-
-## Trello
-
-### Chercher/créer une action
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/actions.png)
-
-### Éditer une action
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/action.png)
-
-## Github
-
-### Chercher/créer une action
-
-Choisir un projet puis cliquer sur "issue" :
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issues.png)
-
-### Éditer une action
-
-![](https://github.com/MonnaieLibreLille/organisation/blob/master/docs/static/img/issue.png)
