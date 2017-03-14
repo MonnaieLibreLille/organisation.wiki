@@ -5,7 +5,7 @@ Une action doit être
 - **réutilisable** : facile à copier, open-source et libre d'accès
 - **historisée** : faciliter les contributions et son évolution
 - **planifiée** : état d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
-- **personnalisée** : montrer les participants (actifs et passifs) et les compétences nécessaires
+- **personnalisée** : montrer les participants (assignés et participants) et les compétences nécessaires
 
 La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
 
