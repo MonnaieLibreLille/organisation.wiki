@@ -1,7 +1,7 @@
 Une action doit être 
 
 - **catégorisée** : par projet [github](https://github.com/monnaielibrelille)/[trello](https://trello.com/monnaielibrelille) ou thématique (argent, bio, amélioration, commerce, etc.)
-- **compréhensible en 1 minute** : un nom comprenant au plus 5 mots, une description à lire en 30 secondes maximum et un résumé utilisant le hashtag "#résumé" dans le cas de commentaires/discussions trop longues pour permettre à n'importe qui de décider de la rejoindre en maximum une minute
+- **compréhensible en 1 minute** : un nom comprenant au plus 5 mots, une description à lire en 30 secondes maximum et un résumé utilisant le hashtag "#résumé" dans le cas de commentaires/discussions trop longues pour permettre à n'importe qui de décider de la rejoindre en maximum une minute. Et découpée en sous-action si trop importante.
 - **historisée** : faciliter les contributions, son évolution et inspirer d'autres actions
 - **planifiée** : état d'avancement (à faire, en cours, fait et poubelle), date de création et d'échéance/péremption pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
 - **personnalisée** : montrer les participants (contributeurs et participants) et les compétences nécessaires
