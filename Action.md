@@ -6,7 +6,7 @@ Une action doit être
 - **planifiée** : état d'avancement (à faire, en cours, fait et poubelle), date de création et d'échéance/péremption pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
 - **personnalisée** : montrer les participants (contributeurs et participants) et les compétences nécessaires
 
-La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
+La **légitimité** d'une action dépend des **effets** qu'elle produit, et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
 
 Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
