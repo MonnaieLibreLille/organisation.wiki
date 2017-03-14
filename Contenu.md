@@ -21,3 +21,9 @@ Github intègre un générateur de site web où le contenu est basé sur du mark
 Vous rédigez ou vous lisez un magnifique document texte rempli d'informations croustillantes que _tout le monde_ devrait connaitre !
 
 Eh bien, sachez que ce document ne va concerner que 20% des gens, alors pourquoi ne pas en faire du contenu volatile, en laissant à la fin un lien vers le document originel ?!
+
+# Contenu administratif
+
+- charte
+- informatique de compte en banque
+- logins ou habilitations
