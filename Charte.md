@@ -1,6 +1,7 @@
 # Valeurs
 
 - **créativité et partage** : légalement protégé pour le partage de connaissance et à la créativité
+- **esprit d'équipe** : écoute et entraide
 - **transparence et accessibilité** : faciliter tout type de contribution
 - **droit à l'erreur** : ne pas bloquer l'initiative par de la décision collective et savoir revenir en arrière si besoin
 
