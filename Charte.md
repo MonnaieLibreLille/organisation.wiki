@@ -1,7 +1,7 @@
 # Valeurs
 
-- **créativité et partage** : légalement protégé pour le partage de connaissance et à la créativité
-- **esprit d'équipe** : écoute et entraide
+- **créativité et partage** : légalement protégé pour le partage de connaissance, pour la créativité et pousser naturellement à l'enrichissement mutuel des compétences
+- **esprit d'équipe** : écoute, entraide et économie d'énergie
 - **transparence et accessibilité** : faciliter tout type de contribution
 - **droit à l'erreur** : ne pas bloquer l'initiative par de la décision collective et savoir revenir en arrière si besoin
 
